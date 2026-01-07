@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html>
-<head>
-    <title>Live Chat</title>
+<head>    <title>Live Chat</title>
         <link rel="stylesheet" href="style.css">
     <style>
         #chatBox {
